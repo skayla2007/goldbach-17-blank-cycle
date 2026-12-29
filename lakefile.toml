@@ -1,0 +1,33 @@
+name = "goldbach-17-blank-cycle"
+version = "1.0.0"
+defaultTargets = ["Verification"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "GoldbachBlank"
+
+[[lean_lib]]
+name = "GoldbachBlankLoop"
+
+[[lean_lib]]
+name = "GoldbachBlankFirst"
+
+[[lean_lib]]
+name = "GoldbachBlankMotion"
+
+[[lean_lib]]
+name = "GoldbachBlankObserver"
+
+[[lean_lib]]
+name = "GoldbachBlankMinimal"
+
+[[lean_lib]]
+name = "GoldbachBlankAlarm"
+
+[[lean_lib]]
+name = "Verification"
+
+[[lean_lib]]
+name = "GoldbachLoopRelative"
